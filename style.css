@@ -347,3 +347,15 @@ footer .wrap{font-weight:500}
   backdrop-filter:blur(5px) saturate(1.05);-webkit-backdrop-filter:blur(5px) saturate(1.05)}
 .city.wide .cityname{color:#54320d;font-weight:700;text-shadow:0 1px 0 rgba(255,255,255,.85)}
 .city.wide .cityt{color:#3f2a12;font-size:14.5px;line-height:1.42;font-weight:600;text-shadow:0 1px 0 rgba(255,255,255,.65)}
+
+/* --- v18: tablet hero — mniejszy panel po lewej, niżej, wyspa bardziej widoczna --- */
+@media(min-width:721px) and (max-width:1180px){
+  .hero{min-height:min(68svh,620px);align-items:center}
+  .heroin{max-width:54%;margin:18px auto 18px 26px;padding:22px 26px}
+  .hero h1{font-size:clamp(32px,4.4vw,46px);margin-bottom:12px}
+  h2{font-size:clamp(26px,3.8vw,40px)}
+  .pagehero h1{font-size:clamp(30px,4.2vw,44px)}
+  .hero .lead{font-size:15.5px;line-height:1.5}
+  .hero .kicker{font-size:10.5px;margin-bottom:10px}
+  .hero .cta{margin-top:16px}
+}
