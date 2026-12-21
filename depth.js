@@ -23,7 +23,7 @@ document.querySelectorAll(".hero,.pagehero").forEach(function(h){
 });
 document.querySelectorAll(".city").forEach(function(c){
   var img=c.querySelector("img");
-  if(img)layers.push({box:c,img:img,inner:null,amt:0.08});
+  if(img)layers.push({box:c,img:img,inner:null,amt:c.classList.contains("wide")?0.035:0.08,scale:c.classList.contains("wide")?1.05:1.14});
 });
 var ticking=false;
 function parallax(){
@@ -34,7 +34,7 @@ function parallax(){
     if(r.bottom<-80||r.top>vh+80)return;
     var p=(r.top+r.height/2-vh/2)/vh; /* -1..1 wokół środka ekranu */
     var y=Math.max(-1,Math.min(1,p))*r.height*l.amt*-1;
-    l.img.style.transform="translate3d(0,"+y.toFixed(1)+"px,0) scale(1.14)";
+    l.img.style.transform="translate3d(0,"+y.toFixed(1)+"px,0) scale("+(l.scale||1.14)+")";
     if(l.inner){
       var t=Math.max(0,-r.top);
       l.inner.style.transform="translate3d(0,"+(t*0.18).toFixed(1)+"px,0)";
@@ -51,7 +51,7 @@ if(!reduce&&layers.length){
 
 /* Tilt kart spółek i zdjęć miast — mysz i dotyk */
 if(!reduce){
-  document.querySelectorAll(".company,.city").forEach(function(card){
+  document.querySelectorAll(".city").forEach(function(card){
     var raf=null;
     function move(cx,cy){
       var r=card.getBoundingClientRect();
