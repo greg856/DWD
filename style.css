@@ -217,3 +217,34 @@ footer{background:linear-gradient(180deg,#fbf4e4,#f3e8d2);color:#244a6e}
   filter:drop-shadow(0 22px 34px rgba(18,54,94,.26)) brightness(1.05)}
 .btn:active{transform:translateY(1px) scale(.99);box-shadow:none;
   filter:drop-shadow(0 7px 14px rgba(18,54,94,.20))}
+
+/* --- v9: lista spółek na telefonie — bez nakładania tekstu --- */
+.company h3,.company p,.company a{min-width:0;overflow-wrap:break-word}
+@media(max-width:720px){
+  .company{grid-template-columns:34px minmax(0,1fr);column-gap:12px;row-gap:4px;align-items:start}
+  .company .no{grid-column:1;grid-row:1}
+  .company h3{grid-column:2;grid-row:1}
+  .company p{grid-column:2;grid-row:2}
+  .company a{grid-column:2;grid-row:3;justify-self:start;white-space:normal;margin-top:2px}
+}
+
+/* --- v9b: cieńsza, elegancka czcionka, wypukły efekt 3D --- */
+body{font-weight:400}
+.bname{font-weight:600;letter-spacing:.22em;color:#0d2f57;text-shadow:0 1px 0 rgba(255,255,255,.95),0 2px 0 rgba(120,160,205,.55),0 3px 0 rgba(70,115,170,.38),0 5px 10px rgba(10,47,87,.28),0 12px 26px rgba(10,47,87,.18)}
+.bname small{font-weight:500;text-shadow:0 1px 0 rgba(255,255,255,.9),0 3px 8px rgba(10,63,125,.25)}
+.nav{font-weight:500}
+h1{font-weight:600;letter-spacing:.035em;line-height:1.04;text-shadow:0 1px 0 rgba(255,255,255,.95),0 2px 0 rgba(120,160,205,.5),0 3px 0 rgba(70,115,170,.34),0 6px 14px rgba(10,47,87,.3),0 18px 42px rgba(10,47,87,.22)}
+h2{font-weight:600;letter-spacing:.045em;line-height:1.08;text-shadow:0 1px 0 rgba(255,255,255,.95),0 2px 0 rgba(120,160,205,.42),0 3px 0 rgba(70,115,170,.26),0 7px 18px rgba(10,47,87,.2)}
+.kicker,.meta{font-weight:600}
+.lead{font-weight:300}
+.btn{font-weight:600;letter-spacing:.14em}
+.cityname{font-weight:600;letter-spacing:.2em;text-shadow:0 1px 0 rgba(255,255,255,.55),0 2px 0 rgba(40,80,130,.45),0 5px 16px rgba(5,30,60,.55)}
+.company .no{font-weight:600}
+.company h3{font-weight:600;letter-spacing:.1em;text-shadow:0 1px 0 rgba(255,255,255,.95),0 3px 8px rgba(10,47,87,.18)}
+.company a{font-weight:600}
+footer .wrap{font-weight:500}
+
+/* --- v9c: mniejszy tytuł i niższy panel hero --- */
+.hero{min-height:min(72svh,680px)}
+.hero h1{font-size:clamp(34px,7vw,72px);margin-bottom:16px}
+.heroin{padding:clamp(22px,3.5vw,40px);margin-bottom:clamp(20px,4vw,40px)}
