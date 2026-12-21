@@ -337,3 +337,13 @@ footer .wrap{font-weight:500}
 
 /* --- v15: plakietka DUBAI usunieta z hero --- */
 .herocap{display:none!important}
+
+
+/* --- v17: podpisy Warszawy i Dublina — wyraźniejszy kontrast na kremowym tle --- */
+.city.wide figcaption{
+  background:linear-gradient(145deg,rgba(255,249,234,.94),rgba(248,233,205,.9));
+  border:1px solid rgba(146,105,55,.38);
+  box-shadow:0 14px 34px rgba(84,55,20,.24),inset 0 1px 0 rgba(255,255,255,.9);
+  backdrop-filter:blur(5px) saturate(1.05);-webkit-backdrop-filter:blur(5px) saturate(1.05)}
+.city.wide .cityname{color:#54320d;font-weight:700;text-shadow:0 1px 0 rgba(255,255,255,.85)}
+.city.wide .cityt{color:#3f2a12;font-size:14.5px;line-height:1.42;font-weight:600;text-shadow:0 1px 0 rgba(255,255,255,.65)}
